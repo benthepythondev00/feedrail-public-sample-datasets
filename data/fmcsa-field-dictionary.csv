@@ -1,0 +1,14 @@
+field,type,description
+dot_number,string,"USDOT number issued by FMCSA. Identifier, kept as text to preserve leading zeros."
+legal_name,string,Legal business name registered with FMCSA.
+dba_name,string,Doing-business-as name when the carrier registered one; empty otherwise.
+phy_city,string,Physical business city from the FMCSA registration record.
+phy_state,string,Two-letter US state code for the physical business address.
+phy_zip,string,ZIP code for the physical business address.
+power_units,integer,Number of power units (trucks) reported in the FMCSA census.
+total_drivers,integer,Number of drivers reported in the FMCSA census.
+fleet_tier,string,"FeedRail fleet segment: owner_operator, small_fleet or larger tier."
+operation_class,string,"FMCSA operating authority class, for example AUTHORIZED FOR HIRE or PRIVATE PROPERTY."
+cargo_json,string,"JSON array of cargo classes the carrier registered, for example [""General Freight""]."
+add_date,date,Date the authority was added in the FMCSA feed (YYYY-MM-DD).
+is_new_authority,integer,1 when the record is a new authority in this snapshot.

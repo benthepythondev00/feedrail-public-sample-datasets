@@ -1,0 +1,163 @@
+{
+  "name": "feedrail-us-fmcsa-new-carrier-sample",
+  "title": "FeedRail US FMCSA New Carrier Authority Sample (December 2026)",
+  "description": "Free 50-row snapshot of newly authorized US FMCSA motor carriers from FeedRail, with USDOT number, legal name, business location, fleet size, cargo classes and authority date.",
+  "version": "2026.12.19",
+  "created": "2026-12-19",
+  "updated": "2026-12-19",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "Creative Commons Zero v1.0 Universal"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FMCSA Company Census File, US Department of Transportation Open Data",
+      "path": "https://datahub.transportation.gov/Trucking-and-Motorcoaches/Company-Census-File/az4n-8mr2"
+    },
+    {
+      "title": "FeedRail live freight sample endpoint",
+      "path": "https://getfeedrail.com/api/samples/freight"
+    },
+    {
+      "title": "FeedRail live service metrics",
+      "path": "https://getfeedrail.com/api/metrics"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "FeedRail",
+      "role": "publisher",
+      "path": "https://getfeedrail.com"
+    }
+  ],
+  "keywords": [
+    "fmcsa",
+    "trucking",
+    "motor carriers",
+    "logistics",
+    "b2b data"
+  ],
+  "resources": [
+    {
+      "name": "fmcsa-new-authorities-2026-12-19",
+      "path": "data/fmcsa-new-authorities-2026-12-19.csv",
+      "format": "csv",
+      "title": "FMCSA new authority carriers, 50-row sample (CSV)",
+      "description": "50 newly authorized US motor carriers from the FeedRail freight feed snapshot on 2026-12-19. Contact fields (phone, email, officer name) are removed.",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "dot_number",
+            "type": "string",
+            "description": "USDOT number issued by FMCSA, kept as text to preserve leading zeros.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "legal_name",
+            "type": "string",
+            "description": "Legal business name registered with FMCSA.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "dba_name",
+            "type": "string",
+            "description": "Doing-business-as name when registered, empty otherwise."
+          },
+          {
+            "name": "phy_city",
+            "type": "string",
+            "description": "Physical business city from the FMCSA registration record."
+          },
+          {
+            "name": "phy_state",
+            "type": "string",
+            "description": "Two-letter US state code for the physical business address."
+          },
+          {
+            "name": "phy_zip",
+            "type": "string",
+            "description": "ZIP code for the physical business address."
+          },
+          {
+            "name": "power_units",
+            "type": "integer",
+            "description": "Number of power units (trucks) reported in the FMCSA census."
+          },
+          {
+            "name": "total_drivers",
+            "type": "integer",
+            "description": "Number of drivers reported in the FMCSA census."
+          },
+          {
+            "name": "fleet_tier",
+            "type": "string",
+            "description": "FeedRail fleet segment, such as owner_operator or small_fleet."
+          },
+          {
+            "name": "operation_class",
+            "type": "string",
+            "description": "FMCSA operating authority class, for example AUTHORIZED FOR HIRE or PRIVATE PROPERTY."
+          },
+          {
+            "name": "cargo_json",
+            "type": "string",
+            "description": "JSON array of registered cargo classes, for example [\"General Freight\"]."
+          },
+          {
+            "name": "add_date",
+            "type": "date",
+            "description": "Date the authority was added in the FMCSA feed (YYYY-MM-DD)."
+          },
+          {
+            "name": "is_new_authority",
+            "type": "integer",
+            "description": "1 when the record is a new authority in this snapshot."
+          }
+        ]
+      }
+    },
+    {
+      "name": "fmcsa-new-authorities-2026-12-19-json",
+      "path": "data/fmcsa-new-authorities-2026-12-19.json",
+      "format": "json",
+      "title": "FMCSA new authority carriers, 50-row sample (JSON)",
+      "description": "The same 50 carrier records as JSON objects with the same 13 field names.",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "fmcsa-field-dictionary",
+      "path": "data/fmcsa-field-dictionary.csv",
+      "format": "csv",
+      "title": "Field dictionary",
+      "description": "Field name, data type and plain description for each of the 13 published columns.",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "field",
+            "type": "string",
+            "description": "Column name used in the CSV and JSON snapshot."
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "Frictionless field type: string, integer or date."
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "Plain-language meaning of the column."
+          }
+        ]
+      }
+    }
+  ]
+}

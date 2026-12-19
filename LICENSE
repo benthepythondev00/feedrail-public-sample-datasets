@@ -1,0 +1,8 @@
+CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+
+The files in this repository (snapshot CSV, snapshot JSON, field dictionary, README and datapackage.json) are dedicated to the public domain under CC0 1.0 Universal.
+
+Full text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+The underlying records come from the FMCSA Company Census File, published by the US Department of Transportation as US federal government public data:
+https://datahub.transportation.gov/Trucking-and-Motorcoaches/Company-Census-File/az4n-8mr2
