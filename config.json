@@ -1,6 +1,6 @@
 {
   "title": "FeedRail US FMCSA New Carrier Authority Sample",
-  "description": "Free 50-row snapshot of newly authorized US FMCSA motor carriers from FeedRail. Includes USDOT number, legal name, city, state, fleet size, cargo and authority date, with CSV, JSON, schema and field dictionary.",
+  "description": "Free 50-row snapshot of newly authorized US FMCSA motor carriers from FeedRail. Includes USDOT number, legal name, city, state, fleet size, cargo and authority date, with CSV, JSON, schema and field dictionary. Snapshot dated 2026-12-19.",
   "logo": "https://getfeedrail.com/favicon.ico",
   "nav": {
     "logo": "https://getfeedrail.com/favicon.ico",
